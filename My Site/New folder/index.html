@@ -1,0 +1,711 @@
+<!DOCTYPE html>
+<html lang="Fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>جریان کد | CodeFlow</title>
+    <!-- CSS Link -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Title Icon -->
+    <link rel="icon" href="images/CodeFlow-logo.png">
+    <!-- Font-Awesome -->
+    <link rel="stylesheet" href="https://lib.arvancloud.ir/font-awesome/6.3.0/css/all.css" />
+    <!-- Font -->
+    <link href='https://fonts.googleapis.com/css?family=Vazirmatn' rel='stylesheet'>
+    <!-- Apply saved theme before paint (avoids a flash of the wrong theme) -->
+    <script>
+        (function () {
+            var savedTheme = localStorage.getItem('site-theme') || 'light';
+            document.documentElement.setAttribute('data-theme', savedTheme);
+        })();
+    </script>
+</head>
+<body class="is-loading">
+    
+    <!-- Loading Screen -->
+    <div class="loader-overlay" id="loaderOverlay">
+        <div class="loader">
+            <div class="circle"></div>
+        </div>
+    </div>
+
+    <!-- Move Up Btn -->
+    <div class="top-div" id="top"></div>
+
+    <!-- Header -->
+    <header id="header">
+        <!-- Menu-Bar -->
+        <nav class="menu-bar">
+
+            <div class="right-header">
+                <div class="mobile-controls">
+                    <i class="fa-solid fa-bars menu-toggle"></i>
+
+                    <!-- Theme Switcher (Mobile) -->
+                    <div class="theme-switcher theme-switcher--mobile">
+                        <button type="button" class="theme-toggle-btn" aria-label="تغییر تم سایت">
+                            <i class="fa-solid fa-circle-half-stroke"></i>
+                        </button>
+                        <div class="theme-options">
+                            <button type="button" class="theme-option" data-theme-choice="light">
+                                <i class="fa-solid fa-sun"></i> روشن
+                            </button>
+                            <button type="button" class="theme-option" data-theme-choice="dark">
+                                <i class="fa-solid fa-moon"></i> تاریک
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <img src="images/site-logo.png" alt="لوگو سایت" class="menu-logo">
+            </div>
+            <!-- Menu Drawer (mobile) -->
+            <div class="menu-drawer">
+
+                <!-- Close Btn -->
+                <button type="button" class="menu-close" aria-label="بستن منو">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+
+                <!-- Menu-Items -->
+                <ul class="menu-items">
+                    <li><a href="#header" class="menu-text-link">خانه</a></li>
+                    <li><a href="#about" class="menu-text-link">درباره من</a></li>
+                    <li><a href="#skills" class="menu-text-link">مهارت ها</a></li>
+                    <li><a href="#project" class="menu-text-link">پروژه ها</a></li>
+                </ul>
+
+                <!-- Social Links (moved here from footer on mobile) -->
+                <div class="menu-social">
+                    <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                    <a href="#" aria-label="Telegram"><i class="fa-brands fa-telegram"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+                </div>
+
+            </div>
+
+            <!-- Menu Overlay (mobile side-drawer backdrop) -->
+            <div class="menu-overlay"></div>
+
+            <!-- Header Actions (Theme Switcher + Contact Button) -->
+            <div class="header-actions">
+                <!-- Theme Switcher (Desktop) -->
+                <div class="theme-switcher theme-switcher--desktop">
+                    <button type="button" class="theme-toggle-btn" aria-label="تغییر تم سایت">
+                        <i class="fa-solid fa-circle-half-stroke"></i>
+                    </button>
+                    <div class="theme-options">
+                        <button type="button" class="theme-option" data-theme-choice="light">
+                            <i class="fa-solid fa-sun"></i> روشن
+                        </button>
+                        <button type="button" class="theme-option" data-theme-choice="dark">
+                            <i class="fa-solid fa-moon"></i> تاریک
+                        </button>
+                    </div>
+                </div>
+
+                <a href="#contact">
+                    <input type="button" value="تماس با من" class="header-contact-btn">
+                </a>
+            </div>
+
+        </nav>
+        
+    </header>
+
+    <!-- Banner -->
+    <div id="banner" class="banner-container">
+
+        <!-- Banner Text -->
+        <div class="banner-text-container">
+            <!-- Title -->
+            <h2 class="banner-title">سلام، من <span style="color: #4361EE;">میلاد فروغی</span> هستم</h2>
+            <!-- Text -->
+            <h3 class="banner-text">توسعه دهنده فرانت اند</h3>
+            <h3 class="banner-text">علاقه مند به طراحی رابط کاربری</h3>
+            <h3 class="banner-text">سازنده وب سایت های مدرن</h3>
+
+            <!-- Btn -->
+            <div class="banner-btn-container">
+                <!-- Contact Button -->
+                <a href="#contact">
+                    <input type="button" value=" تماس با من" class="contact-btn">
+                </a>
+                <!-- Visit Button -->
+                <a href="#project">
+                    <input type="button" value="مشاهده پروژه ها" class="visit-project-btn">
+                </a>
+            </div>
+        </div>
+
+         <!-- Banner Photo -->
+        <div class="benner-photo"></div>
+
+    </div>
+
+    <!-- About Me -->
+    <section id="about" class="about-me-section">
+
+        <!-- Title Page -->
+        <div class="page-title-container">
+            <h1 class="title-page">درباره من</h1>
+            <!-- Text Page -->
+            <p class="text-page">
+                طراح و توسعه‌دهنده فرانت‌اند با علاقه به خلق وب‌سایت‌های مدرن 
+            </p>
+        </div>
+
+        <!-- My Skills Container -->
+        <div class="my-skills-container">
+            <!-- Title -->
+            <h3 class="my-skills-title">
+                <i class="fas fa-microchip about-me-icon"></i>
+                مهارت های من
+            </h3>
+
+            <!-- Skills -->
+            <div class="skills-wrapper">
+
+                <div class="html5-skills-div">
+                <i class="fa-brands fa-html5 skills-icon"></i>
+                HTML5
+                </div>
+
+                <div class="css3-skills-div">
+                <i class="fa-brands fa-css3-alt skills-icon"></i>
+                CSS3
+                </div>
+
+                <div class="js-skills-div">
+                <i class="fa-brands fa-js skills-icon"></i>
+                JavaScript
+                </div>
+
+                <div class="github-skills-div">
+                <i class="fa-brands fa-github skills-icon"></i>
+                GitHub
+                </div>
+
+                <div class="react-skills-div">
+                <i class="fa-brands fa-react skills-icon"></i>
+                React
+                </div>
+
+                <div class="git-skills-div">
+                <i class="fa-brands fa-git-alt skills-icon"></i>
+                Git
+                </div>
+
+            </div>
+        </div>
+
+        <!-- My Info Container -->
+        <div class="my-info-container">
+            <!-- Title -->
+            <h3 class="my-info-title">
+                <i class="fa-solid fa-user about-me-icon"></i>
+                اطلاعات شخصی
+            </h3>
+            <!-- Text -->
+            <div class="my-info-text"> 
+                <i class="fa-solid fas fa-graduation-cap about-me-icon"></i>
+                <p>میلاد فروغی</p> 
+            </div>
+            <!-- Text -->
+            <div class="my-info-text">
+                <i class="fa-solid fa-calendar-alt about-me-icon"></i>
+                <p>متولد 1387 (18 ساله)</p>
+            </div>
+            <!-- Text -->
+            <div class="my-info-text">
+                <i class="fa-solid fa-pen-ruler about-me-icon"></i>
+                <p>فرانت اند</p>
+            </div>
+            <div class="my-info-text">
+                <i class="fa-solid fa-code about-me-icon"></i>
+                <p>+5 پروژه</p>
+            </div>
+            <!-- Text -->
+            <div class="my-info-text">
+                <i class="fa-solid fas fa-map-marker-alt about-me-icon"></i>
+                <p>ایران، اصفهان</p>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- My Skills -->
+    <section id="skills">
+
+        <div class="page-title-container">
+            <!-- Title Page -->
+            <h1 class="title-page">مهارت های من</h1>
+            <!-- Text Page -->
+            <p class="text-page">
+                در اینجا مهارت‌ها و تخصص فنی من در توسعه وب آورده شده است
+            </p>
+        </div>
+
+        <div class="my-skills-section">
+        <!-- Skills Title -->
+        <h3 class="skills-title">
+            <i class="fa-solid fas fa-code skill-icon"></i>
+            فرانت اند
+        </h3>
+
+        <!-- Skill -->
+        <div class="skill">
+            <!-- Info (Name , Icon , Number) -->
+            <div class="info">
+                <span><i class="fa-brands fa-html5 html"></i>HTML5</span>
+                <span>90%</span>
+            </div>
+            <!-- Progress -->
+            <div class="progress">
+                <div class="bar html-bar"></div>
+            </div>
+        </div>
+
+        <!-- Skill -->
+        <div class="skill">
+            <!-- Info (Name , Icon , Number) -->
+            <div class="info">
+                <span><i class="fa-brands fa-css3-alt css"></i>CSS3</span>
+                <span>75%</span>
+            </div>
+            <!-- Progress -->
+            <div class="progress">
+                <div class="bar css-bar"></div>
+            </div>
+        </div>
+
+        <!-- Skill -->
+        <div class="skill">
+            <!-- Info (Name , Icon , Number) -->
+            <div class="info">
+                <span><i class="fa-brands fa-js js"></i>JavaScript</span>
+                <span>10%</span>
+            </div>
+            <!-- Progress -->
+            <div class="progress">
+                <div class="bar js-bar"></div>
+            </div>
+        </div>
+
+        <!-- Skill -->
+        <div class="skill">
+            <!-- Info (Name , Icon , Number) -->
+            <div class="info">
+                <span><i class="fa-brands fa-react react"></i>React.js</span>
+                <span>10%</span>
+            </div>
+            <!-- Progress -->
+            <div class="progress">
+                <div class="bar react-bar"></div>
+         </div>
+        </div>
+
+        </div>
+    </section>
+
+    <!-- My Projects -->
+    <section id="project">
+
+        <div class="page-title-container">
+            <!-- Title Page -->
+            <h1 class="title-page">پروژه‌ ها</h1>
+            <!-- Text Page -->
+            <p class="text-page">
+                در اینجا نمونه کار های من آورده شده است
+            </p>
+        </div>
+
+        <section class="my-project-container">
+        <!-- Project -->
+        <div class="project">
+
+            <!-- Project Photo -->
+            <img src="images/Food-Project.png" alt="فروشگاه فست فود Foodies" class="project-img">
+            
+            <!-- Project Skills -->
+            <div class="project-skills-container">
+
+                <!-- Skill -->
+                <div class="project-skills">
+                    <i class="fa-brands fa-html5 project-HTML5-icon"></i>
+                    HTML
+                </div>
+                <!-- Skill -->
+                <div class="project-skills">
+                    <i class="fa-brands fa-css3-alt project-CSS3-icon"></i>
+                    CSS3
+                </div>
+
+            </div> 
+
+            <!-- Project Title -->
+            <h3 class="project-title">Foodies Fast Food</h3>
+            <!-- Project Info -->
+            <p class="project-info">
+                وبسایت فست فود Foodies با طراحی مدرن و تم مربوط به غذا ساخته شده با HTML5 و CSS3
+            </p>
+
+            <!-- Photo Visit Btn -->
+            <a href="images/Foodies.png" target="_blank"  class="site-visit-btn">
+                <!-- Text -->
+                مشاهده کامل عکس
+            </a>
+
+            <!-- Project Footer -->
+            <div class="project-footer">
+
+                <p>
+                    <i class="fas fa-file-alt project-footer-icons"></i>
+                    تک صفحه
+                </p>
+
+                <p>
+                    <i class="fas fa-calendar-alt project-footer-icons"></i>
+                    خرداد 1405
+                </p>
+
+            </div>
+        </div>
+
+        <!-- Project -->
+        <div class="project">
+
+            <!-- Project Photo -->
+            <img src="images/Sabzaneh-Project.png" alt="فروشگاه گیاه سبزانه" class="project-img">
+    
+            <!-- Project Skills -->
+            <div class="project-skills-container">
+
+                <!-- Skill -->
+                <div class="project-skills">
+                    <i class="fa-brands fa-html5 project-HTML5-icon"></i>
+                    HTML
+                </div>
+                <!-- Skill -->
+                <div class="project-skills">
+                    <i class="fa-brands fa-css3-alt project-CSS3-icon"></i>
+                    CSS3
+                </div>
+
+            </div>
+
+            <!-- Project Title -->
+            <h3 class="project-title">Sabzaneh Plant Shop</h3>
+            <!-- Project Info -->
+            <p class="project-info">
+                فروشگاه آنلاین گیاه ، سبزانه همراه با تم مدرن و مربوط به گیاهان ساخته شده با HTML5 و  CSS3
+            </p>
+
+            <!-- Photo Visit Btn -->
+            <a href="images/Sabzaneh.png" target="_blank"  class="site-visit-btn">
+                <!-- Text -->
+                مشاهده کامل عکس
+            </a>
+
+            <!-- Project Footer -->
+            <div class="project-footer">
+
+                <p>
+                    <i class="fas fa-file-alt project-footer-icons"></i>
+                    تک صفحه
+                </p>
+                <p>
+                    <i class="fas fa-calendar-alt project-footer-icons"></i>
+                    خرداد 1405
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- Project -->
+        <div class="project">
+
+            <!-- Project Photo -->
+            <img src="images/Car-Project.png" alt="فروشگاه ماشین" class="project-img">
+
+            <!-- Project Skills -->
+            <div class="project-skills-container">
+
+                <!-- Skill -->
+                <div class="project-skills">
+                    <i class="fa-brands fa-html5 project-HTML5-icon"></i>
+                    HTML
+                </div>
+                <!-- Skill -->
+                <div class="project-skills">
+                    <i class="fa-brands fa-css3-alt project-CSS3-icon"></i>
+                    CSS3
+                </div>
+
+            </div> 
+
+            <!-- Project Title -->
+            <h3 class="project-title">CarHub</h3>
+            <!-- Project Info -->
+            <p class="project-info">
+                فروشگاه ماشین ، CarHub همراه با تمی جذاب و مدرن ساخته شده با HTML5 و CSS3
+            </p>
+
+            <!-- Photo Visit Btn -->
+            <a href="images/CarHub.png" target="_blank"  class="site-visit-btn">
+                <!-- Text -->
+                مشاهده کامل عکس
+            </a>
+
+            <!-- Project Footer -->
+            <div class="project-footer">
+                
+                <p>
+                    <i class="fas fa-file-alt project-footer-icons"></i>
+                    تک صفحه
+                </p>
+                <p>
+                    <i class="fas fa-calendar-alt project-footer-icons"></i>
+                    خرداد 1405
+                </p>
+
+            </div>
+        </div>
+
+        <!-- Project -->
+        <div class="project">
+
+            <!-- Project Photo -->
+            <img src="images/HomeAppliances-Project.png" alt="" class="project-img">
+
+            <!-- Project Skills -->
+            <div class="project-skills-container">
+
+                <!-- Skill -->
+                <div class="project-skills">
+                    <i class="fa-brands fa-html5 project-HTML5-icon"></i>
+                    HTML
+                </div>
+                <!-- Skill -->
+                <div class="project-skills">
+                    <i class="fa-brands fa-css3-alt project-CSS3-icon"></i>
+                    CSS3
+                </div>
+
+            </div> 
+
+            <!-- Project Title -->
+            <h3 class="project-title">Home Appliances</h3>
+            <!-- Project Info -->
+            <p class="project-info">
+                فروشگاه آنلاین لوازم خانگی ، Home Appliances شامل بهترین برند ها و قیمت مناسب ، ساخته شده با HTML5 و CSS3
+            </p>
+
+            <!-- Photo Visit Btn -->
+            <a href="images/HomeAppliances.png" target="_blank"  class="site-visit-btn">
+                <!-- Text -->
+                مشاهده کامل عکس
+            </a>
+            
+            <!-- Project Footer -->
+            <div class="project-footer">
+        
+                <p>
+                    <i class="fas fa-file-alt project-footer-icons"></i>
+                    تک صفحه
+                </p>
+                <p>
+                    <i class="fas fa-calendar-alt project-footer-icons"></i>
+                    خرداد 1405
+                </p>
+
+            </div>
+        </div>
+
+        </section>
+
+    </section>
+
+    <!-- Contact Me -->
+    <section id="contact" class="contact-me-container">
+        
+        <div class="page-title-container">
+            <!-- Title Page -->
+            <h1 class="title-page">ارتباط با من</h1>
+            <!-- Text Page -->
+            <p class="text-page">
+                پروژه‌ای در ذهن دارید یا فقط می‌خواهید سلام کنید؟ خوشحال می‌شوم از شما بشنوم!
+            </p>
+        </div>
+
+        <!-- Contact Me Media Container -->
+        <section class="contact-me-media-container">
+            
+            <!-- Contact Media -->
+            <div class="contact-me-media">
+
+                <!-- Media Icon -->
+                <i class="fa-solid fa-envelope contact-me-media-icons"></i>
+                <!-- Media Info -->
+                <div>
+                    <p class="contact-me-media-name">Email</p>
+                    <p class="contact-me-media-link">MiladForoughi@gmail.com</p>
+                </div>
+
+            </div>
+
+            <!-- Contact Media -->
+            <div class="contact-me-media">
+
+                <!-- Media Icon -->
+                <i class="fa-brands fa-github contact-me-media-icons"></i>
+                <!-- Media Info -->
+                <div>
+                    <p class="contact-me-media-name">GitHub</p>
+                    <p class="contact-me-media-link">github.com/Milad</p>
+                </div>
+
+            </div>
+
+            <!-- Contact Media -->
+            <div class="contact-me-media">
+
+                <!-- Media Icon -->
+                <i class="fa-brands fa-telegram contact-me-media-icons"></i>
+                <!-- Media Info -->
+                <div>
+                    <p class="contact-me-media-name">Telegram</p>
+                    <p class="contact-me-media-link">https://t.me/MiladForoughi</p>
+                </div>
+
+            </div>
+
+            <!-- Contact Media -->
+            <div class="contact-me-media">
+
+                <!-- Media Icon -->
+                <i class="fa-brands fa-linkedin contact-me-media-icons"></i>
+                <!-- Media Info -->
+                <div>
+                    <p class="contact-me-media-name">Linkedin</p>
+                    <p class="contact-me-media-link">linkedin.com/in/Milad</p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Contact Me Form Container  -->
+         <section class="contact-me-form-container">
+
+            <!-- Inputs -->
+             <label for="username">
+                <i class="fa-regular fa-user contact-form-icons"></i>
+                نام شما
+             </label>
+             <input type="text" id="username" placeholder="میلاد فروغی" class="contact-from-input">
+
+             <label for="email">
+                <i class="fa-regular fa-envelope contact-form-icons"></i>
+                آدرس ایمیل
+             </label>
+             <input type="email" id="email" placeholder="MiladForoughi@gmail.com" class="contact-from-input">  
+
+             <label for="subject">
+                <i class="fa-regular fa-pen-to-square contact-form-icons"></i>
+                موضوع
+             </label>
+             <input type="text" id="subject" placeholder="موضوع خود را وارد نمایید..." class="contact-from-input"> 
+
+             <label for="message">
+                <i class="fa-regular fa-message contact-form-icons"></i>
+                پیام
+             </label>
+             <textarea id="message" rows="4" placeholder="پیام خود را وارد نمایید..." class="contact-from-textarea"></textarea>
+
+             <a href="#">
+                <button class="contact-form-send-btn">ارسال پیام</button>
+             </a>
+
+         </section>
+
+    </section>
+
+    <!-- Footer -->
+    <footer id="footer">
+
+        <section class="footer-container">
+
+            <!-- Logo Container -->
+            <section class="logo-section">
+                <img src="images/site-logo.png" alt="لوگو سایت" class="footer-logo">
+                <p class="little-text">توسعه دهنده فرانت اند</p>
+            </section>
+        
+            <!-- Quick Access Container -->
+            <section class="quick-access-section">
+
+            <div class="quick-access-div">
+                <a href="#">خانه</a>
+                <i class="fa-solid fa-house quick-access-icon"></i>
+            </div>
+
+            <div class="quick-access-div">
+                <a href="#">درباره</a>
+                <i class="fa-solid fa-user quick-access-icon"></i>
+            </div>
+
+            <div class="quick-access-div">
+                <a href="#">مهارت ها</a>
+                <i class="fa-solid fas fa-code quick-access-icon"></i>
+            </div>
+
+            <div class="quick-access-div">
+                <a href="#">پروژه ها</a>
+                <i class="fa-solid fas fa-project-diagram quick-access-icon"></i>
+            </div>
+
+            <div class="quick-access-div">
+                <a href="#">ارتباط</a>
+                <i class="fa-solid fa-envelope quick-access-icon"></i>
+            </div>
+
+            </section>
+        
+            <!-- Media Container -->
+            <section class="media-section">
+
+            <div class="media-div">
+                <a href="#">GitHub</a>
+                <i class="fa-brands fa-github media-icon"></i>
+            </div>
+
+            <div class="media-div">
+                <a href="#">Telegram</a>
+                <i class="fa-brands fa-telegram media-icon"></i>
+            </div>
+
+            <div class="media-div">
+                <a href="#">Instagram</a>
+                <i class="fa-brands fa-instagram media-icon"></i>
+            </div>
+
+            <div class="media-div">
+                <a href="#">Email</a>
+                <i class="fa-solid fa-envelope media-icon"></i>
+            </div>
+
+            </section>
+
+        </section>
+        <div class="copyright-div">© 1405  میلاد فروغی. تمامی حقوق محفوظ است.</div>
+    </footer>
+    
+
+    <!-- Move Up Link -->
+    <a href="#top" class="back-to-top"><i class="fa-solid fa-arrow-up"></i></a>
+    <script src="script.js"></script>
+
+</body>
+</html>

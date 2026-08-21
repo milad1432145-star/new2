@@ -1,0 +1,481 @@
+* {
+  margin: 0;
+  padding: 0;
+  scrollbar-width: thin;
+  scrollbar-color: #00ffff85 transparent;
+  box-sizing: border-box;
+  font-family: "Vazirmatn";
+}
+
+body {
+  background-color: #181b1e;
+}
+
+a {
+  text-decoration: none;
+  color: white;
+}
+
+/* --- Start Coding --- */
+
+/* Title Page */
+.title-page {
+  color: #00ffff;
+  text-align: center;
+  margin-bottom: 10px;
+  font-size: 35px;
+}
+
+/* -- Header -- */
+#header {
+  width: 100%;
+  margin-bottom: 50px;
+  background-color: #15171a;
+  padding: 20px;
+  box-shadow: 0px 0px 20px #00ffff;
+}
+
+/* -- Navigation -- */
+
+/* Menu Bar */
+.menu-bar {
+  display: flex;
+  flex-wrap: wrap;
+  color: white;
+  justify-content: space-around;
+  align-items: center;
+}
+
+/* Logo */
+.menu-logo {
+  width: 180px;
+}
+
+/* Menu Items */
+.menu-items {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+/* -- Text Link -- */
+.menu-text-link {
+  text-decoration: none;
+  color: white;
+  padding-bottom: 7px;
+  position: relative;
+  font-size: 17.5px;
+}
+.menu-text-link::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background-color: #00ffff;
+  transform: scaleX(0);
+  transform-origin: right;
+  transition: transform 0.5s ease;
+}
+.menu-text-link:hover::after {
+  transform: scaleX(1);
+}
+
+/* Contact Btn */
+.header-contact-btn {
+  border: none;
+  border-radius: 10px 0px 10px 0px;
+  background-color: transparent;
+  box-shadow: inset 1.5px 1.5px 5px #00ffff;
+  color: white;
+  outline: none;
+  padding: 10px 25px;
+  transition: all 0.7s;
+}
+.header-contact-btn:hover {
+  box-shadow: 1.5px 1.5px 5px #00ffff;
+  border-radius: 0px 10px 0px 10px;
+  transition: all 0.7s;
+  cursor: pointer;
+}
+
+/* -- Banner -- */
+.banner-container {
+  padding: 100px 160px;
+  display: flex;
+  gap: 50px;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Banner Photo */
+.benner-photo {
+  background-image: url("images/icon3D.png");
+  border: 2px solid #00ffff;
+  border-radius: 30% 70% 70% 30% / 30% 30% 70% 70%;
+  background-size: cover;
+  padding: 160px;
+  color: white;
+  box-shadow: inset 0px 0px 10px #00ffff;
+}
+
+/* Text-Container */
+.banner-text-container {
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+}
+
+/* Title */
+.banner-title {
+  color: white;
+  font-size: 30px;
+  margin-bottom: 20px;
+}
+
+/* -- Banner Text -- */
+.banner-text {
+  color: white;
+  width: 30ch;
+  margin-top: 10px;
+  padding-right: 10px;
+  overflow: hidden;
+  white-space: nowrap;
+  border-right: 3px solid #bcbcbced;
+  animation: blink 0.7s infinite;
+}
+
+@keyframes blink {
+  40% {
+    border-color: transparent;
+  }
+}
+
+/* -- Button Banner -- */
+
+/* Btn-Container */
+.banner-btn-container {
+  display: flex;
+  margin-top: 50px;
+  width: 350px;
+  justify-content: space-between;
+}
+
+/* Buttons */
+.contact-btn {
+  font-weight: bold;
+  width: 140px;
+  cursor: pointer;
+  padding: 15px 20px;
+  background-color: transparent;
+  outline: none;
+  border: 1.5px solid #00ffffcf;
+  color: white;
+  border-radius: 30px;
+  font-size: 15px;
+  transition: all 0.5s;
+}
+.contact-btn:hover {
+  transform: translateY(-6px);
+  transition: all 0.3s;
+}
+
+.visit-project-btn {
+  font-weight: bold;
+  width: 140px;
+  cursor: pointer;
+  padding: 15px 20px;
+  background-color: #00ffffe5;
+  color: black;
+  outline: none;
+  border: none;
+  border-radius: 30px;
+  font-size: 15px;
+  transition: all 0.5s;
+}
+
+.visit-project-btn:hover {
+  transform: translateY(-6px);
+  transition: all 0.3s;
+}
+
+/* --- َAbout Me --- */
+
+/* About Me Container */
+.about-me-section {
+  display: flex;
+  margin: 50px 150px;
+  gap: 50px;
+  justify-content: space-between;
+}
+
+/* About Text Page */
+.text-page {
+  color: white;
+  text-align: center;
+  font-size: 15px;
+}
+
+/* -- My Info -- */
+.my-info-container {
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: column;
+  background-color: #15171a;
+  color: white;
+  width: 450px;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0px 0px 8px rgba(255, 255, 255, 0.532);
+  transition: all 0.4s;
+}
+.my-info-container:hover {
+  transform: translateY(-4.5px);
+  transition: all 0.4s;
+}
+
+/* My Info Title */
+.my-info-title {
+  margin-bottom: 12px;
+  font-size: 23px;
+}
+
+/* My Info Text */
+.my-info-text {
+  margin-bottom: 10px;
+}
+
+/* About Me Icons */
+.about-me-icon {
+  color: #00ffff;
+}
+
+/* -- My skills -- */
+.my-skills-container {
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: column;
+  background-color: #15171a;
+  color: white;
+  width: 500px;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0px 0px 8px rgba(255, 255, 255, 0.532);
+  transition: all 0.4s;
+}
+.my-skills-container:hover {
+  transform: translateY(-4.5px);
+  transition: all 0.4s;
+}
+
+/* My Skills Title */
+.my-skills-title {
+  font-size: 23px;
+}
+
+/* Skills Div */
+.html5-skills-div,
+.css3-skills-div,
+.js-skills-div,
+.react-skills-div,
+.github-skills-div,
+.git-skills-div {
+  border: 1.5px solid rgba(255, 255, 255, 0.164);
+  padding: 15px;
+  border-radius: 15px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 120px;
+  margin-left: 10px;
+  margin-top: 15px;
+  transition: all 0.4s;
+  cursor: pointer;
+}
+
+/* -- Skills Icons -- */
+.skills-icon {
+  font-size: 27px;
+}
+
+/* HTML5 Icon */
+.html5-skills-div:hover {
+  color: rgb(255, 145, 0);
+  transform: scale(1.04);
+  transition: all 0.4s;
+}
+
+/* CSS3 Icon */
+.css3-skills-div:hover {
+  color: rgb(0, 153, 255);
+  transform: scale(1.04);
+  transition: all 0.4s;
+}
+
+/* JAVASCRIPT Icon */
+.js-skills-div:hover {
+  color: yellow;
+  transform: scale(1.04);
+  transition: all 0.4s;
+}
+
+/* GITHUB Icon */
+.github-skills-div:hover {
+  color: gray;
+  transform: scale(1.04);
+  transition: all 0.4s;
+}
+
+/* REACT Icon */
+.react-skills-div:hover {
+  color: #00ffff;
+  transform: scale(1.04);
+  transition: all 0.4s;
+}
+
+/* GIT Icon */
+.git-skills-div:hover {
+  color: rgb(255, 106, 0);
+  transform: scale(1.04);
+  transition: all 0.4s;
+}
+
+/* --- My Skills --- */
+.my-skills-section {
+  display: flex;
+  margin: 50px 150px;
+  gap: 50px;
+  justify-content: space-between;
+}
+
+/* --- Footer --- */
+#footer {
+  width: 100%;
+  margin-top: 50px;
+  background-color: #15171a;
+  padding: 50px 20px;
+  box-shadow: 0px 0px 20px #00ffff;
+}
+
+/* -- Footer Container -- */
+.footer-container {
+  display: flex;
+  color: white;
+  align-items: center;
+  justify-content: space-around;
+}
+
+/* -- Logo Container -- */
+.logo-section {
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+}
+
+/* Logo */
+.footer-logo {
+  width: 210px;
+}
+
+/* Little Text */
+.little-text {
+  font-weight: bold;
+}
+
+/* -- Logo Container -- */
+.quick-access-section {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+}
+
+/* Quick Access */
+.quick-access-div {
+  direction: ltr;
+  box-shadow: inset 1px 1px 1.5px white;
+  background-color: #15171a;
+  padding: 11px;
+  border-radius: 10px;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+  width: 140px;
+  transition: all 0.4s;
+}
+.quick-access-div:hover {
+  cursor: pointer;
+  box-shadow: inset 2px 2px 2px white;
+  transition: all 0.4s;
+  transform: translateY(-4px);
+}
+
+/* Quick Access Icon */
+.quick-access-icon {
+  color: #00ffff;
+}
+
+/* --- Media Section --- */
+.media-section {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+}
+
+/* Media */
+.media-div {
+  direction: ltr;
+  box-shadow: inset 1px 1px 1.5px white;
+  background-color: #15171a;
+  padding: 11px;
+  border-radius: 10px;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+  width: 140px;
+  transition: all 0.4s;
+}
+.media-div:hover {
+  cursor: pointer;
+  box-shadow: inset 2px 2px 2px white;
+  transition: all 0.4s;
+  transform: translateY(-4px);
+}
+
+/* Media Icon */
+.media-icon {
+  font-size: 18px;
+}
+
+/* CopyRight Div ------------------*/
+.copyright-div{
+
+}
+
+/* --- Move Up Btn --- */
+.back-to-top {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  width: 50px;
+  height: 50px;
+  background: #00ffff;
+  color: black;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  z-index: 9999;
+  transition: all 0.4s;
+}
+.back-to-top:hover {
+  transition: all 0.4s;
+  box-shadow: 0px 0px 8px #00ffff;
+  transform: scale(1.04);
+}
